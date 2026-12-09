@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MaxTemp.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8e5abb7e04055a76d85928a6003164be7e1d2925")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
 [assembly: System.Reflection.AssemblyProductAttribute("MaxTemp.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MaxTemp.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

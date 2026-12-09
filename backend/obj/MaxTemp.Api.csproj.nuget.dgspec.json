@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/Users/nikolaspasic/IT Schule/C#/Projekt Serverraum Temperatur/ServerTempProjektITS/backend/MaxTemp.Api.csproj": {}
+    "/Users/nikolaspasic/IT Schule/Csharp/Projekt Serverraum Temperatur/ServerTempProjektITS/backend/MaxTemp.Api.csproj": {}
   },
   "projects": {
-    "/Users/nikolaspasic/IT Schule/C#/Projekt Serverraum Temperatur/ServerTempProjektITS/backend/MaxTemp.Api.csproj": {
+    "/Users/nikolaspasic/IT Schule/Csharp/Projekt Serverraum Temperatur/ServerTempProjektITS/backend/MaxTemp.Api.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/nikolaspasic/IT Schule/C#/Projekt Serverraum Temperatur/ServerTempProjektITS/backend/MaxTemp.Api.csproj",
+        "projectUniqueName": "/Users/nikolaspasic/IT Schule/Csharp/Projekt Serverraum Temperatur/ServerTempProjektITS/backend/MaxTemp.Api.csproj",
         "projectName": "MaxTemp.Api",
-        "projectPath": "/Users/nikolaspasic/IT Schule/C#/Projekt Serverraum Temperatur/ServerTempProjektITS/backend/MaxTemp.Api.csproj",
+        "projectPath": "/Users/nikolaspasic/IT Schule/Csharp/Projekt Serverraum Temperatur/ServerTempProjektITS/backend/MaxTemp.Api.csproj",
         "packagesPath": "/Users/nikolaspasic/.nuget/packages/",
-        "outputPath": "/Users/nikolaspasic/IT Schule/C#/Projekt Serverraum Temperatur/ServerTempProjektITS/backend/obj/",
+        "outputPath": "/Users/nikolaspasic/IT Schule/Csharp/Projekt Serverraum Temperatur/ServerTempProjektITS/backend/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/Users/nikolaspasic/.nuget/NuGet/NuGet.Config"
