@@ -1,6 +1,6 @@
 @MaxTemp.Api_HostAddress = http://localhost:5032
 
-GET {{MaxTemp.Api_HostAddress}}/weatherforecast/
+GET {{MaxTemp.Api_HostAddress}}/sensor-temperatures
 Accept: application/json
 
 ###
